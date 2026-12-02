@@ -1,0 +1,13 @@
+id,atom_sayisi,smiles,durum,MW,QED,TPSA,logP,aromatik_halka,tuhaf_grup,bazik_amin
+gen_s20_15,20,CC(C)CCCCCCCC[C@@H](N)c1ccnc(=O)o1,ok,280.4,0.66,69.1,3.81,1,False,True
+gen_s20_19,20,CC1=CC=C(COC(=N)Cc2cc(C)ccn2)N(C)C1,ok,271.4,0.68,49.2,2.7,1,False,True
+gen_s25_11,25,CCNCCCN(CCC[C@H]1CN1)COCCCNc1ccccc1,ok,348.5,0.24,58.5,2.52,1,False,True
+gen_s25_17,25,C=C[C@@H](C)C/C=C/[C@H](C)CCC[C@@H]1Oc2c([nH]c(=O)n2C)CC[C@H]1N,ok,347.5,0.71,73.0,3.31,1,False,True
+gen_s25_18,25,C[C@@H](CCOc1cccc(O)c1F)CNc1c(N)cc(CO)cc1O,ok,350.4,0.37,108.0,2.83,2,False,False
+gen_s25_1,25,CC[C@@H]1N=C(OCC2=CN(c3ccccc3)CC=C2)O[C@H]2CCC[C@@H]12,ok,338.5,0.82,34.1,4.3,1,False,False
+gen_s25_4,25,B[C@H](C)c1cc(CNC(=S)CN[C@@H]2C[C@@H](C(=O)O)CS2)n(CCC)c1,ok,381.4,0.45,66.3,1.76,1,False,True
+gen_s25_7,25,Cc1ccc(O)c(OCN(CCOCCCCCC=C=O)C(=O)O)c1,ok,351.4,0.34,96.3,2.98,1,False,False
+gen_s30_12,30,CCN1C=C(CN[C@@H](NCO)[C@H](O)/C=N\Cc2cccc(NC=N)c2)[C@]2(CC1)CO2,ok,416.5,0.13,128.5,0.47,1,False,True
+gen_s30_18,30,CCC[C@@H]1C[C@@]2(C)c3c(c(C)cc(CNC[C@@H](O)CO)c31)SC1=CC[C@@]3(C)O[C@H]3[C@@H]12,ok,429.6,0.57,65.0,4.15,1,False,True
+gen_s30_4,30,CCCCC1=CC(=O)N/C(=C\OC2=N[C@@H](c3cc(O)cc(C)c3CO)C[C@@H]2CC)C1,ok,412.5,0.57,91.2,4.56,1,False,False
+gen_s30_6,30,CCNC[C@H]1C[C@H](c2ccc(N)cc2)N=C([C@@H](O)CCCc2cc(CC)ccn2)N1,ok,409.6,0.45,95.6,3.02,2,False,True

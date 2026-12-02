@@ -1,0 +1,720 @@
+MODEL 1
+REMARK VINA RESULT:    -9.009      0.000      0.000
+REMARK INTER + INTRA:         -14.058
+REMARK INTER:                 -13.223
+REMARK INTRA:                  -0.835
+REMARK UNBOUND:                -0.835
+REMARK  Name = uretilen/gen_s30_18_lig.pdb
+REMARK  13 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_28
+REMARK    2  A    between atoms: C_2  and  Cl_30
+REMARK    3  A    between atoms: C_3  and  C_9
+REMARK    4  A    between atoms: C_5  and  O_7
+REMARK    5  A    between atoms: C_5  and  C_15
+REMARK    6  A    between atoms: C_5  and  C_26
+REMARK    7  A    between atoms: C_8  and  C_11
+REMARK    8  A    between atoms: C_8  and  C_20
+REMARK    9  A    between atoms: O_13  and  C_26
+REMARK   10  A    between atoms: C_15  and  N_29
+REMARK   11  A    between atoms: C_18  and  C_23
+REMARK   12  A    between atoms: C_20  and  C_22
+REMARK   13  A    between atoms: C_28  and  N_29
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1 C    LIG B 372       9.149  -0.911  58.690  1.00  0.00    +0.000 A 
+ATOM      2 C    LIG B 372      10.180  -0.894  61.030  1.00  0.00    +0.000 A 
+ATOM      3 C    LIG B 372      12.142   2.501  58.705  1.00  0.00    +0.000 C 
+ATOM      4 C    LIG B 372       9.128  -1.186  60.185  1.00  0.00    +0.000 A 
+ATOM      5 C    LIG B 372      11.321  -0.369  60.409  1.00  0.00    +0.000 A 
+ATOM      6 C    LIG B 372      12.408   0.938  58.307  1.00  0.00    +0.000 C 
+ATOM      7 S    LIG B 372      12.686  -0.078  61.283  1.00  0.00    +0.000 S 
+ATOM      8 C    LIG B 372      10.819  -0.137  56.583  1.00  0.00    +0.000 C 
+ATOM      9 C    LIG B 372      10.283  -0.415  58.011  1.00  0.00    +0.000 A 
+ATOM     10 C    LIG B 372      15.174  -0.494  60.596  1.00  0.00    +0.000 C 
+ATOM     11 C    LIG B 372      11.373  -0.015  58.951  1.00  0.00    +0.000 A 
+ATOM     12 O    LIG B 372      15.531  -0.843  57.440  1.00  0.00    +0.000 OA
+ATOM     13 C    LIG B 372      17.609  -0.230  57.499  1.00  0.00    +0.000 C 
+ATOM     14 C    LIG B 372      13.985  -0.037  60.087  1.00  0.00    +0.000 C 
+ATOM     15 C    LIG B 372      13.795   0.423  58.749  1.00  0.00    +0.000 C 
+ATOM     16 C    LIG B 372      16.305  -0.091  58.251  1.00  0.00    +0.000 C 
+ATOM     17 C    LIG B 372      12.126   0.740  56.761  1.00  0.00    +0.000 C 
+ATOM     18 C    LIG B 372      14.959   0.439  57.773  1.00  0.00    +0.000 C 
+ATOM     19 C    LIG B 372      16.376  -0.475  59.716  1.00  0.00    +0.000 C 
+ATOM     20 Cl   LIG B 372      10.116  -0.937  62.971  1.00  0.00    +0.000 C 
+ENDROOT
+BRANCH   8  21
+ATOM     21 C    LIG B 372      11.230  -1.424  55.743  1.00  0.00    +0.000 C 
+BRANCH  21  22
+ATOM     22 C    LIG B 372      12.554  -0.658  55.093  1.00  0.00    +0.000 C 
+ATOM     23 C    LIG B 372      13.601  -1.395  54.149  1.00  0.00    +0.000 C 
+ENDBRANCH  21  22
+ENDBRANCH   8  21
+BRANCH   1  24
+ATOM     24 C    LIG B 372       7.825  -1.235  57.844  1.00  0.00    +0.000 C 
+BRANCH  24  25
+ATOM     25 N    LIG B 372       7.868  -2.378  56.898  1.00  0.00    +0.000 N 
+ATOM     26  H   LIG B 372       8.378  -3.124  57.371  1.00  0.00    +0.000 HD
+ATOM     27  H   LIG B 372       8.281  -1.960  56.065  1.00  0.00    +0.000 HD
+BRANCH  25  28
+ATOM     28 C    LIG B 372       6.635  -2.983  56.374  1.00  0.00    +0.000 C 
+BRANCH  28  29
+ATOM     29 C    LIG B 372       6.774  -3.947  55.151  1.00  0.00    +0.000 C 
+BRANCH  29  30
+ATOM     30 O    LIG B 372       6.300  -5.248  55.490  1.00  0.00    +0.000 OA
+ATOM     31  H   LIG B 372       6.236  -5.789  54.687  1.00  0.00    +0.000 HD
+ENDBRANCH  29  30
+BRANCH  29  32
+ATOM     32 C    LIG B 372       5.965  -3.377  53.949  1.00  0.00    +0.000 C 
+BRANCH  32  33
+ATOM     33 O    LIG B 372       4.848  -2.569  54.513  1.00  0.00    +0.000 OA
+ATOM     34  H   LIG B 372       5.129  -1.644  54.597  1.00  0.00    +0.000 HD
+ENDBRANCH  32  33
+ENDBRANCH  29  32
+ENDBRANCH  28  29
+ENDBRANCH  25  28
+ENDBRANCH  24  25
+ENDBRANCH   1  24
+TORSDOF 9
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -8.935      3.689      8.393
+REMARK INTER + INTRA:         -13.948
+REMARK INTER:                 -12.923
+REMARK INTRA:                  -1.025
+REMARK UNBOUND:                -0.835
+REMARK  Name = uretilen/gen_s30_18_lig.pdb
+REMARK  13 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_28
+REMARK    2  A    between atoms: C_2  and  Cl_30
+REMARK    3  A    between atoms: C_3  and  C_9
+REMARK    4  A    between atoms: C_5  and  O_7
+REMARK    5  A    between atoms: C_5  and  C_15
+REMARK    6  A    between atoms: C_5  and  C_26
+REMARK    7  A    between atoms: C_8  and  C_11
+REMARK    8  A    between atoms: C_8  and  C_20
+REMARK    9  A    between atoms: O_13  and  C_26
+REMARK   10  A    between atoms: C_15  and  N_29
+REMARK   11  A    between atoms: C_18  and  C_23
+REMARK   12  A    between atoms: C_20  and  C_22
+REMARK   13  A    between atoms: C_28  and  N_29
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1 C    LIG B 372      15.716   0.470  56.559  1.00  0.00    +0.000 A 
+ATOM      2 C    LIG B 372      13.844  -0.376  55.037  1.00  0.00    +0.000 A 
+ATOM      3 C    LIG B 372      11.911   2.447  58.050  1.00  0.00    +0.000 C 
+ATOM      4 C    LIG B 372      15.175  -0.077  55.249  1.00  0.00    +0.000 A 
+ATOM      5 C    LIG B 372      13.005  -0.196  56.145  1.00  0.00    +0.000 A 
+ATOM      6 C    LIG B 372      12.544   1.014  58.518  1.00  0.00    +0.000 C 
+ATOM      7 S    LIG B 372      11.415  -0.619  56.064  1.00  0.00    +0.000 S 
+ATOM      8 C    LIG B 372      15.026   0.983  59.222  1.00  0.00    +0.000 C 
+ATOM      9 C    LIG B 372      14.920   0.638  57.715  1.00  0.00    +0.000 A 
+ATOM     10 C    LIG B 372       9.946  -1.778  57.889  1.00  0.00    +0.000 C 
+ATOM     11 C    LIG B 372      13.472   0.403  57.439  1.00  0.00    +0.000 A 
+ATOM     12 O    LIG B 372      11.236  -1.580  60.806  1.00  0.00    +0.000 OA
+ATOM     13 C    LIG B 372       9.317  -1.808  61.787  1.00  0.00    +0.000 C 
+ATOM     14 C    LIG B 372      10.916  -0.818  57.745  1.00  0.00    +0.000 C 
+ATOM     15 C    LIG B 372      11.474  -0.057  58.817  1.00  0.00    +0.000 C 
+ATOM     16 C    LIG B 372       9.944  -1.352  60.489  1.00  0.00    +0.000 C 
+ATOM     17 C    LIG B 372      13.547   1.256  59.720  1.00  0.00    +0.000 C 
+ATOM     18 C    LIG B 372      10.992  -0.275  60.241  1.00  0.00    +0.000 C 
+ATOM     19 C    LIG B 372       9.390  -2.027  59.249  1.00  0.00    +0.000 C 
+ATOM     20 Cl   LIG B 372      13.037  -0.789  53.319  1.00  0.00    +0.000 C 
+ENDROOT
+BRANCH   8  21
+ATOM     21 C    LIG B 372      15.626  -0.163  60.148  1.00  0.00    +0.000 C 
+BRANCH  21  22
+ATOM     22 C    LIG B 372      14.481   0.095  61.324  1.00  0.00    +0.000 C 
+ATOM     23 C    LIG B 372      14.189  -0.949  62.489  1.00  0.00    +0.000 C 
+ENDBRANCH  21  22
+ENDBRANCH   8  21
+BRANCH   1  24
+ATOM     24 C    LIG B 372      17.274   0.841  56.637  1.00  0.00    +0.000 C 
+BRANCH  24  25
+ATOM     25 N    LIG B 372      18.238  -0.067  55.966  1.00  0.00    +0.000 N 
+ATOM     26  H   LIG B 372      18.168   0.126  54.967  1.00  0.00    +0.000 HD
+ATOM     27  H   LIG B 372      17.951  -0.984  56.306  1.00  0.00    +0.000 HD
+BRANCH  25  28
+ATOM     28 C    LIG B 372      19.671  -0.039  56.296  1.00  0.00    +0.000 C 
+BRANCH  28  29
+ATOM     29 C    LIG B 372      20.333  -1.388  56.726  1.00  0.00    +0.000 C 
+BRANCH  29  30
+ATOM     30 O    LIG B 372      21.642  -1.495  56.171  1.00  0.00    +0.000 OA
+ATOM     31  H   LIG B 372      22.172  -0.728  56.441  1.00  0.00    +0.000 HD
+ENDBRANCH  29  30
+BRANCH  29  32
+ATOM     32 C    LIG B 372      20.402  -1.459  58.279  1.00  0.00    +0.000 C 
+BRANCH  32  33
+ATOM     33 O    LIG B 372      19.003  -1.393  58.786  1.00  0.00    +0.000 OA
+ATOM     34  H   LIG B 372      18.387  -1.381  58.036  1.00  0.00    +0.000 HD
+ENDBRANCH  32  33
+ENDBRANCH  29  32
+ENDBRANCH  28  29
+ENDBRANCH  25  28
+ENDBRANCH  24  25
+ENDBRANCH   1  24
+TORSDOF 9
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -8.676      3.314      8.288
+REMARK INTER + INTRA:         -13.568
+REMARK INTER:                 -12.899
+REMARK INTRA:                  -0.669
+REMARK UNBOUND:                -0.835
+REMARK  Name = uretilen/gen_s30_18_lig.pdb
+REMARK  13 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_28
+REMARK    2  A    between atoms: C_2  and  Cl_30
+REMARK    3  A    between atoms: C_3  and  C_9
+REMARK    4  A    between atoms: C_5  and  O_7
+REMARK    5  A    between atoms: C_5  and  C_15
+REMARK    6  A    between atoms: C_5  and  C_26
+REMARK    7  A    between atoms: C_8  and  C_11
+REMARK    8  A    between atoms: C_8  and  C_20
+REMARK    9  A    between atoms: O_13  and  C_26
+REMARK   10  A    between atoms: C_15  and  N_29
+REMARK   11  A    between atoms: C_18  and  C_23
+REMARK   12  A    between atoms: C_20  and  C_22
+REMARK   13  A    between atoms: C_28  and  N_29
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1 C    LIG B 372      14.500   0.046  57.449  1.00  0.00    +0.000 A 
+ATOM      2 C    LIG B 372      12.842  -0.737  55.667  1.00  0.00    +0.000 A 
+ATOM      3 C    LIG B 372      10.467   1.730  58.677  1.00  0.00    +0.000 C 
+ATOM      4 C    LIG B 372      14.127  -0.405  56.047  1.00  0.00    +0.000 A 
+ATOM      5 C    LIG B 372      11.883  -0.690  56.689  1.00  0.00    +0.000 A 
+ATOM      6 C    LIG B 372      11.117   0.288  59.090  1.00  0.00    +0.000 C 
+ATOM      7 S    LIG B 372      10.334  -1.168  56.401  1.00  0.00    +0.000 S 
+ATOM      8 C    LIG B 372      13.510   0.295  60.055  1.00  0.00    +0.000 C 
+ATOM      9 C    LIG B 372      13.580   0.080  58.521  1.00  0.00    +0.000 A 
+ATOM     10 C    LIG B 372       8.741  -2.541  57.953  1.00  0.00    +0.000 C 
+ATOM     11 C    LIG B 372      12.182  -0.188  58.072  1.00  0.00    +0.000 A 
+ATOM     12 O    LIG B 372       9.707  -2.547  60.999  1.00  0.00    +0.000 OA
+ATOM     13 C    LIG B 372       7.709  -2.938  61.744  1.00  0.00    +0.000 C 
+ATOM     14 C    LIG B 372       9.672  -1.534  57.996  1.00  0.00    +0.000 C 
+ATOM     15 C    LIG B 372      10.076  -0.848  59.181  1.00  0.00    +0.000 C 
+ATOM     16 C    LIG B 372       8.446  -2.345  60.564  1.00  0.00    +0.000 C 
+ATOM     17 C    LIG B 372      11.975   0.464  60.410  1.00  0.00    +0.000 C 
+ATOM     18 C    LIG B 372       9.459  -1.209  60.522  1.00  0.00    +0.000 C 
+ATOM     19 C    LIG B 372       8.059  -2.930  59.219  1.00  0.00    +0.000 C 
+ATOM     20 Cl   LIG B 372      12.241  -1.030  53.844  1.00  0.00    +0.000 C 
+ENDROOT
+BRANCH   8  21
+ATOM     21 C    LIG B 372      14.066  -0.902  60.941  1.00  0.00    +0.000 C 
+BRANCH  21  22
+ATOM     22 C    LIG B 372      15.218   0.068  61.645  1.00  0.00    +0.000 C 
+ATOM     23 C    LIG B 372      16.549   0.512  60.895  1.00  0.00    +0.000 C 
+ENDBRANCH  21  22
+ENDBRANCH   8  21
+BRANCH   1  24
+ATOM     24 C    LIG B 372      16.021   0.472  57.726  1.00  0.00    +0.000 C 
+BRANCH  24  25
+ATOM     25 N    LIG B 372      17.066  -0.052  56.812  1.00  0.00    +0.000 N 
+ATOM     26  H   LIG B 372      16.690   0.030  55.867  1.00  0.00    +0.000 HD
+ATOM     27  H   LIG B 372      17.240  -0.984  57.187  1.00  0.00    +0.000 HD
+BRANCH  25  28
+ATOM     28 C    LIG B 372      18.414   0.533  56.776  1.00  0.00    +0.000 C 
+BRANCH  28  29
+ATOM     29 C    LIG B 372      19.578  -0.379  56.269  1.00  0.00    +0.000 C 
+BRANCH  29  30
+ATOM     30 O    LIG B 372      20.553   0.400  55.581  1.00  0.00    +0.000 OA
+ATOM     31  H   LIG B 372      20.454   1.334  55.826  1.00  0.00    +0.000 HD
+ENDBRANCH  29  30
+BRANCH  29  32
+ATOM     32 C    LIG B 372      20.231  -1.105  57.481  1.00  0.00    +0.000 C 
+BRANCH  32  33
+ATOM     33 O    LIG B 372      19.170  -1.285  58.511  1.00  0.00    +0.000 OA
+ATOM     34  H   LIG B 372      18.516  -0.573  58.430  1.00  0.00    +0.000 HD
+ENDBRANCH  32  33
+ENDBRANCH  29  32
+ENDBRANCH  28  29
+ENDBRANCH  25  28
+ENDBRANCH  24  25
+ENDBRANCH   1  24
+TORSDOF 9
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -8.611      3.238      8.510
+REMARK INTER + INTRA:         -13.473
+REMARK INTER:                 -12.636
+REMARK INTRA:                  -0.837
+REMARK UNBOUND:                -0.835
+REMARK  Name = uretilen/gen_s30_18_lig.pdb
+REMARK  13 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_28
+REMARK    2  A    between atoms: C_2  and  Cl_30
+REMARK    3  A    between atoms: C_3  and  C_9
+REMARK    4  A    between atoms: C_5  and  O_7
+REMARK    5  A    between atoms: C_5  and  C_15
+REMARK    6  A    between atoms: C_5  and  C_26
+REMARK    7  A    between atoms: C_8  and  C_11
+REMARK    8  A    between atoms: C_8  and  C_20
+REMARK    9  A    between atoms: O_13  and  C_26
+REMARK   10  A    between atoms: C_15  and  N_29
+REMARK   11  A    between atoms: C_18  and  C_23
+REMARK   12  A    between atoms: C_20  and  C_22
+REMARK   13  A    between atoms: C_28  and  N_29
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1 C    LIG B 372      15.576  -0.300  58.377  1.00  0.00    +0.000 A 
+ATOM      2 C    LIG B 372      14.873  -0.810  55.972  1.00  0.00    +0.000 A 
+ATOM      3 C    LIG B 372      11.861   2.194  57.611  1.00  0.00    +0.000 C 
+ATOM      4 C    LIG B 372      15.850  -0.724  56.944  1.00  0.00    +0.000 A 
+ATOM      5 C    LIG B 372      13.569  -0.534  56.406  1.00  0.00    +0.000 A 
+ATOM      6 C    LIG B 372      11.940   0.670  58.196  1.00  0.00    +0.000 C 
+ATOM      7 S    LIG B 372      12.295  -0.707  55.378  1.00  0.00    +0.000 S 
+ATOM      8 C    LIG B 372      13.517   0.241  60.193  1.00  0.00    +0.000 C 
+ATOM      9 C    LIG B 372      14.278  -0.043  58.873  1.00  0.00    +0.000 A 
+ATOM     10 C    LIG B 372       9.920  -1.676  55.882  1.00  0.00    +0.000 C 
+ATOM     11 C    LIG B 372      13.251  -0.047  57.790  1.00  0.00    +0.000 A 
+ATOM     12 O    LIG B 372       9.268  -1.754  59.009  1.00  0.00    +0.000 OA
+ATOM     13 C    LIG B 372       7.127  -1.713  58.673  1.00  0.00    +0.000 C 
+ATOM     14 C    LIG B 372      10.887  -0.872  56.430  1.00  0.00    +0.000 C 
+ATOM     15 C    LIG B 372      10.790  -0.234  57.704  1.00  0.00    +0.000 C 
+ATOM     16 C    LIG B 372       8.441  -1.324  58.033  1.00  0.00    +0.000 C 
+ATOM     17 C    LIG B 372      12.067   0.724  59.774  1.00  0.00    +0.000 C 
+ATOM     18 C    LIG B 372       9.544  -0.413  58.556  1.00  0.00    +0.000 C 
+ATOM     19 C    LIG B 372       8.650  -1.873  56.635  1.00  0.00    +0.000 C 
+ATOM     20 Cl   LIG B 372      15.187  -1.050  54.071  1.00  0.00    +0.000 C 
+ENDROOT
+BRANCH   8  21
+ATOM     21 C    LIG B 372      13.333  -1.006  61.162  1.00  0.00    +0.000 C 
+BRANCH  21  22
+ATOM     22 C    LIG B 372      11.880  -0.435  61.729  1.00  0.00    +0.000 C 
+ATOM     23 C    LIG B 372      11.725   0.278  63.144  1.00  0.00    +0.000 C 
+ENDBRANCH  21  22
+ENDBRANCH   8  21
+BRANCH   1  24
+ATOM     24 C    LIG B 372      16.822  -0.173  59.379  1.00  0.00    +0.000 C 
+BRANCH  24  25
+ATOM     25 N    LIG B 372      18.184  -0.125  58.790  1.00  0.00    +0.000 N 
+ATOM     26  H   LIG B 372      18.720   0.530  59.360  1.00  0.00    +0.000 HD
+ATOM     27  H   LIG B 372      17.995   0.118  57.818  1.00  0.00    +0.000 HD
+BRANCH  25  28
+ATOM     28 C    LIG B 372      19.005  -1.337  58.663  1.00  0.00    +0.000 C 
+BRANCH  28  29
+ATOM     29 C    LIG B 372      20.354  -1.210  57.883  1.00  0.00    +0.000 C 
+BRANCH  29  30
+ATOM     30 O    LIG B 372      21.100  -2.421  57.985  1.00  0.00    +0.000 OA
+ATOM     31  H   LIG B 372      20.612  -3.057  58.531  1.00  0.00    +0.000 HD
+ENDBRANCH  29  30
+BRANCH  29  32
+ATOM     32 C    LIG B 372      20.058  -0.886  56.389  1.00  0.00    +0.000 C 
+BRANCH  32  33
+ATOM     33 O    LIG B 372      19.801   0.578  56.298  1.00  0.00    +0.000 OA
+ATOM     34  H   LIG B 372      19.627   0.819  55.374  1.00  0.00    +0.000 HD
+ENDBRANCH  32  33
+ENDBRANCH  29  32
+ENDBRANCH  28  29
+ENDBRANCH  25  28
+ENDBRANCH  24  25
+ENDBRANCH   1  24
+TORSDOF 9
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -8.419      3.529      6.108
+REMARK INTER + INTRA:         -13.191
+REMARK INTER:                 -12.497
+REMARK INTRA:                  -0.694
+REMARK UNBOUND:                -0.835
+REMARK  Name = uretilen/gen_s30_18_lig.pdb
+REMARK  13 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_28
+REMARK    2  A    between atoms: C_2  and  Cl_30
+REMARK    3  A    between atoms: C_3  and  C_9
+REMARK    4  A    between atoms: C_5  and  O_7
+REMARK    5  A    between atoms: C_5  and  C_15
+REMARK    6  A    between atoms: C_5  and  C_26
+REMARK    7  A    between atoms: C_8  and  C_11
+REMARK    8  A    between atoms: C_8  and  C_20
+REMARK    9  A    between atoms: O_13  and  C_26
+REMARK   10  A    between atoms: C_15  and  N_29
+REMARK   11  A    between atoms: C_18  and  C_23
+REMARK   12  A    between atoms: C_20  and  C_22
+REMARK   13  A    between atoms: C_28  and  N_29
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1 C    LIG B 372      11.189  -0.775  61.252  1.00  0.00    +0.000 A 
+ATOM      2 C    LIG B 372      13.711  -0.358  61.216  1.00  0.00    +0.000 A 
+ATOM      3 C    LIG B 372      11.870   2.465  58.145  1.00  0.00    +0.000 C 
+ATOM      4 C    LIG B 372      12.571  -0.764  61.882  1.00  0.00    +0.000 A 
+ATOM      5 C    LIG B 372      13.527  -0.002  59.873  1.00  0.00    +0.000 A 
+ATOM      6 C    LIG B 372      11.863   0.846  57.919  1.00  0.00    +0.000 C 
+ATOM      7 S    LIG B 372      14.819   0.395  58.932  1.00  0.00    +0.000 S 
+ATOM      8 C    LIG B 372       9.838  -0.473  58.820  1.00  0.00    +0.000 C 
+ATOM      9 C    LIG B 372      10.954  -0.457  59.895  1.00  0.00    +0.000 A 
+ATOM     10 C    LIG B 372      15.265  -0.235  56.435  1.00  0.00    +0.000 C 
+ATOM     11 C    LIG B 372      12.177   0.070  59.221  1.00  0.00    +0.000 A 
+ATOM     12 O    LIG B 372      12.615  -1.183  54.919  1.00  0.00    +0.000 OA
+ATOM     13 C    LIG B 372      13.409  -0.648  52.974  1.00  0.00    +0.000 C 
+ATOM     14 C    LIG B 372      14.256   0.163  57.274  1.00  0.00    +0.000 C 
+ATOM     15 C    LIG B 372      12.900   0.371  56.878  1.00  0.00    +0.000 C 
+ATOM     16 C    LIG B 372      13.541  -0.322  54.445  1.00  0.00    +0.000 C 
+ATOM     17 C    LIG B 372      10.386   0.372  57.597  1.00  0.00    +0.000 C 
+ATOM     18 C    LIG B 372      12.486   0.159  55.432  1.00  0.00    +0.000 C 
+ATOM     19 C    LIG B 372      14.951  -0.427  54.991  1.00  0.00    +0.000 C 
+ATOM     20 Cl   LIG B 372      15.443  -0.034  62.033  1.00  0.00    +0.000 C 
+ENDROOT
+BRANCH   8  21
+ATOM     21 C    LIG B 372       9.447  -1.909  58.258  1.00  0.00    +0.000 C 
+BRANCH  21  22
+ATOM     22 C    LIG B 372       7.975  -1.882  59.027  1.00  0.00    +0.000 C 
+ATOM     23 C    LIG B 372       7.488  -3.043  60.001  1.00  0.00    +0.000 C 
+ENDBRANCH  21  22
+ENDBRANCH   8  21
+BRANCH   1  24
+ATOM     24 C    LIG B 372       9.944  -1.201  62.169  1.00  0.00    +0.000 C 
+BRANCH  24  25
+ATOM     25 N    LIG B 372       9.588  -0.320  63.309  1.00  0.00    +0.000 N 
+ATOM     26  H   LIG B 372       8.583  -0.159  63.246  1.00  0.00    +0.000 HD
+ATOM     27  H   LIG B 372      10.217   0.472  63.181  1.00  0.00    +0.000 HD
+BRANCH  25  28
+ATOM     28 C    LIG B 372       9.860  -0.720  64.698  1.00  0.00    +0.000 C 
+BRANCH  28  29
+ATOM     29 C    LIG B 372       8.818  -1.659  65.390  1.00  0.00    +0.000 C 
+BRANCH  29  30
+ATOM     30 O    LIG B 372       9.238  -3.018  65.295  1.00  0.00    +0.000 OA
+ATOM     31  H   LIG B 372       8.591  -3.520  64.774  1.00  0.00    +0.000 HD
+ENDBRANCH  29  30
+BRANCH  29  32
+ATOM     32 C    LIG B 372       8.664  -1.247  66.883  1.00  0.00    +0.000 C 
+BRANCH  32  33
+ATOM     33 O    LIG B 372      10.023  -1.273  67.491  1.00  0.00    +0.000 OA
+ATOM     34  H   LIG B 372      10.563  -0.564  67.107  1.00  0.00    +0.000 HD
+ENDBRANCH  32  33
+ENDBRANCH  29  32
+ENDBRANCH  28  29
+ENDBRANCH  25  28
+ENDBRANCH  24  25
+ENDBRANCH   1  24
+TORSDOF 9
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -8.268      4.018      8.862
+REMARK INTER + INTRA:         -12.970
+REMARK INTER:                 -11.900
+REMARK INTRA:                  -1.070
+REMARK UNBOUND:                -0.835
+REMARK  Name = uretilen/gen_s30_18_lig.pdb
+REMARK  13 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_28
+REMARK    2  A    between atoms: C_2  and  Cl_30
+REMARK    3  A    between atoms: C_3  and  C_9
+REMARK    4  A    between atoms: C_5  and  O_7
+REMARK    5  A    between atoms: C_5  and  C_15
+REMARK    6  A    between atoms: C_5  and  C_26
+REMARK    7  A    between atoms: C_8  and  C_11
+REMARK    8  A    between atoms: C_8  and  C_20
+REMARK    9  A    between atoms: O_13  and  C_26
+REMARK   10  A    between atoms: C_15  and  N_29
+REMARK   11  A    between atoms: C_18  and  C_23
+REMARK   12  A    between atoms: C_20  and  C_22
+REMARK   13  A    between atoms: C_28  and  N_29
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1 C    LIG B 372       9.943   0.365  62.411  1.00  0.00    +0.000 A 
+ATOM      2 C    LIG B 372       8.525   0.736  64.506  1.00  0.00    +0.000 A 
+ATOM      3 C    LIG B 372       9.271  -3.751  64.203  1.00  0.00    +0.000 C 
+ATOM      4 C    LIG B 372       9.443   1.194  63.582  1.00  0.00    +0.000 A 
+ATOM      5 C    LIG B 372       8.022  -0.550  64.266  1.00  0.00    +0.000 A 
+ATOM      6 C    LIG B 372       8.340  -2.972  63.108  1.00  0.00    +0.000 C 
+ATOM      7 S    LIG B 372       6.840  -1.175  65.226  1.00  0.00    +0.000 S 
+ATOM      8 C    LIG B 372       9.508  -2.021  61.014  1.00  0.00    +0.000 C 
+ATOM      9 C    LIG B 372       9.445  -0.921  62.105  1.00  0.00    +0.000 A 
+ATOM     10 C    LIG B 372       4.763  -2.602  64.529  1.00  0.00    +0.000 C 
+ATOM     11 C    LIG B 372       8.528  -1.436  63.166  1.00  0.00    +0.000 A 
+ATOM     12 O    LIG B 372       5.080  -3.880  61.617  1.00  0.00    +0.000 OA
+ATOM     13 C    LIG B 372       3.687  -5.483  62.053  1.00  0.00    +0.000 C 
+ATOM     14 C    LIG B 372       6.100  -2.451  64.256  1.00  0.00    +0.000 C 
+ATOM     15 C    LIG B 372       6.829  -3.223  63.302  1.00  0.00    +0.000 C 
+ATOM     16 C    LIG B 372       4.636  -4.515  62.722  1.00  0.00    +0.000 C 
+ATOM     17 C    LIG B 372       8.853  -3.316  61.650  1.00  0.00    +0.000 C 
+ATOM     18 C    LIG B 372       6.130  -4.313  62.506  1.00  0.00    +0.000 C 
+ATOM     19 C    LIG B 372       4.012  -3.675  63.819  1.00  0.00    +0.000 C 
+ATOM     20 Cl   LIG B 372       8.069   1.613  66.178  1.00  0.00    +0.000 C 
+ENDROOT
+BRANCH   8  21
+ATOM     21 C    LIG B 372       8.713  -1.704  59.674  1.00  0.00    +0.000 C 
+BRANCH  21  22
+ATOM     22 C    LIG B 372       7.976  -3.193  59.681  1.00  0.00    +0.000 C 
+ATOM     23 C    LIG B 372       6.894  -3.626  58.597  1.00  0.00    +0.000 C 
+ENDBRANCH  21  22
+ENDBRANCH   8  21
+BRANCH   1  24
+ATOM     24 C    LIG B 372      11.067   1.001  61.460  1.00  0.00    +0.000 C 
+BRANCH  24  25
+ATOM     25 N    LIG B 372      12.378   0.311  61.378  1.00  0.00    +0.000 N 
+ATOM     26  H   LIG B 372      12.364  -0.420  62.088  1.00  0.00    +0.000 HD
+ATOM     27  H   LIG B 372      13.039   1.080  61.485  1.00  0.00    +0.000 HD
+BRANCH  25  28
+ATOM     28 C    LIG B 372      12.830  -0.327  60.132  1.00  0.00    +0.000 C 
+BRANCH  28  29
+ATOM     29 C    LIG B 372      14.172   0.182  59.513  1.00  0.00    +0.000 C 
+BRANCH  29  30
+ATOM     30 O    LIG B 372      14.151   1.601  59.384  1.00  0.00    +0.000 OA
+ATOM     31  H   LIG B 372      13.539   1.852  58.674  1.00  0.00    +0.000 HD
+ENDBRANCH  29  30
+BRANCH  29  32
+ATOM     32 C    LIG B 372      15.359  -0.256  60.420  1.00  0.00    +0.000 C 
+BRANCH  32  33
+ATOM     33 O    LIG B 372      15.299   0.573  61.656  1.00  0.00    +0.000 OA
+ATOM     34  H   LIG B 372      14.681   0.170  62.286  1.00  0.00    +0.000 HD
+ENDBRANCH  32  33
+ENDBRANCH  29  32
+ENDBRANCH  28  29
+ENDBRANCH  25  28
+ENDBRANCH  24  25
+ENDBRANCH   1  24
+TORSDOF 9
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -8.259      3.732      7.446
+REMARK INTER + INTRA:         -12.956
+REMARK INTER:                 -12.466
+REMARK INTRA:                  -0.490
+REMARK UNBOUND:                -0.835
+REMARK  Name = uretilen/gen_s30_18_lig.pdb
+REMARK  13 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_28
+REMARK    2  A    between atoms: C_2  and  Cl_30
+REMARK    3  A    between atoms: C_3  and  C_9
+REMARK    4  A    between atoms: C_5  and  O_7
+REMARK    5  A    between atoms: C_5  and  C_15
+REMARK    6  A    between atoms: C_5  and  C_26
+REMARK    7  A    between atoms: C_8  and  C_11
+REMARK    8  A    between atoms: C_8  and  C_20
+REMARK    9  A    between atoms: O_13  and  C_26
+REMARK   10  A    between atoms: C_15  and  N_29
+REMARK   11  A    between atoms: C_18  and  C_23
+REMARK   12  A    between atoms: C_20  and  C_22
+REMARK   13  A    between atoms: C_28  and  N_29
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1 C    LIG B 372      13.544  -0.852  56.574  1.00  0.00    +0.000 A 
+ATOM      2 C    LIG B 372      10.999  -1.096  56.583  1.00  0.00    +0.000 A 
+ATOM      3 C    LIG B 372      11.961   2.720  58.885  1.00  0.00    +0.000 C 
+ATOM      4 C    LIG B 372      12.226  -1.337  55.996  1.00  0.00    +0.000 A 
+ATOM      5 C    LIG B 372      11.043  -0.411  57.806  1.00  0.00    +0.000 A 
+ATOM      6 C    LIG B 372      12.372   1.251  59.472  1.00  0.00    +0.000 C 
+ATOM      7 S    LIG B 372       9.663  -0.155  58.667  1.00  0.00    +0.000 S 
+ATOM      8 C    LIG B 372      14.695   0.325  58.838  1.00  0.00    +0.000 C 
+ATOM      9 C    LIG B 372      13.647  -0.188  57.817  1.00  0.00    +0.000 A 
+ATOM     10 C    LIG B 372       9.312  -0.299  61.254  1.00  0.00    +0.000 C 
+ATOM     11 C    LIG B 372      12.308   0.148  58.388  1.00  0.00    +0.000 A 
+ATOM     12 O    LIG B 372      12.065  -0.172  62.871  1.00  0.00    +0.000 OA
+ATOM     13 C    LIG B 372      11.100   0.567  64.666  1.00  0.00    +0.000 C 
+ATOM     14 C    LIG B 372      10.213   0.144  60.318  1.00  0.00    +0.000 C 
+ATOM     15 C    LIG B 372      11.458   0.774  60.620  1.00  0.00    +0.000 C 
+ATOM     16 C    LIG B 372      10.937   0.508  63.164  1.00  0.00    +0.000 C 
+ATOM     17 C    LIG B 372      13.911   1.255  59.852  1.00  0.00    +0.000 C 
+ATOM     18 C    LIG B 372      11.866   1.007  62.065  1.00  0.00    +0.000 C 
+ATOM     19 C    LIG B 372       9.618  -0.074  62.695  1.00  0.00    +0.000 C 
+ATOM     20 Cl   LIG B 372       9.269  -1.417  55.762  1.00  0.00    +0.000 C 
+ENDROOT
+BRANCH   8  21
+ATOM     21 C    LIG B 372      15.420  -0.799  59.699  1.00  0.00    +0.000 C 
+BRANCH  21  22
+ATOM     22 C    LIG B 372      16.927  -0.282  59.226  1.00  0.00    +0.000 C 
+ATOM     23 C    LIG B 372      18.162  -1.269  59.048  1.00  0.00    +0.000 C 
+ENDBRANCH  21  22
+ENDBRANCH   8  21
+BRANCH   1  24
+ATOM     24 C    LIG B 372      14.885  -1.142  55.744  1.00  0.00    +0.000 C 
+BRANCH  24  25
+ATOM     25 N    LIG B 372      15.707   0.021  55.324  1.00  0.00    +0.000 N 
+ATOM     26  H   LIG B 372      15.686   0.683  56.099  1.00  0.00    +0.000 HD
+ATOM     27  H   LIG B 372      15.273   0.291  54.442  1.00  0.00    +0.000 HD
+BRANCH  25  28
+ATOM     28 C    LIG B 372      17.120  -0.137  54.949  1.00  0.00    +0.000 C 
+BRANCH  28  29
+ATOM     29 C    LIG B 372      18.153   0.816  55.632  1.00  0.00    +0.000 C 
+BRANCH  29  30
+ATOM     30 O    LIG B 372      17.529   1.550  56.684  1.00  0.00    +0.000 OA
+ATOM     31  H   LIG B 372      17.186   2.387  56.334  1.00  0.00    +0.000 HD
+ENDBRANCH  29  30
+BRANCH  29  32
+ATOM     32 C    LIG B 372      19.338  -0.022  56.193  1.00  0.00    +0.000 C 
+BRANCH  32  33
+ATOM     33 O    LIG B 372      20.580   0.476  55.538  1.00  0.00    +0.000 OA
+ATOM     34  H   LIG B 372      21.320   0.420  56.163  1.00  0.00    +0.000 HD
+ENDBRANCH  32  33
+ENDBRANCH  29  32
+ENDBRANCH  28  29
+ENDBRANCH  25  28
+ENDBRANCH  24  25
+ENDBRANCH   1  24
+TORSDOF 9
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -8.226      3.409      6.180
+REMARK INTER + INTRA:         -12.908
+REMARK INTER:                 -12.147
+REMARK INTRA:                  -0.761
+REMARK UNBOUND:                -0.835
+REMARK  Name = uretilen/gen_s30_18_lig.pdb
+REMARK  13 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_28
+REMARK    2  A    between atoms: C_2  and  Cl_30
+REMARK    3  A    between atoms: C_3  and  C_9
+REMARK    4  A    between atoms: C_5  and  O_7
+REMARK    5  A    between atoms: C_5  and  C_15
+REMARK    6  A    between atoms: C_5  and  C_26
+REMARK    7  A    between atoms: C_8  and  C_11
+REMARK    8  A    between atoms: C_8  and  C_20
+REMARK    9  A    between atoms: O_13  and  C_26
+REMARK   10  A    between atoms: C_15  and  N_29
+REMARK   11  A    between atoms: C_18  and  C_23
+REMARK   12  A    between atoms: C_20  and  C_22
+REMARK   13  A    between atoms: C_28  and  N_29
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1 C    LIG B 372      12.141  -0.691  56.392  1.00  0.00    +0.000 A 
+ATOM      2 C    LIG B 372       9.801  -1.499  57.034  1.00  0.00    +0.000 A 
+ATOM      3 C    LIG B 372      10.340   2.609  58.936  1.00  0.00    +0.000 C 
+ATOM      4 C    LIG B 372      10.877  -1.505  56.168  1.00  0.00    +0.000 A 
+ATOM      5 C    LIG B 372       9.967  -0.725  58.191  1.00  0.00    +0.000 A 
+ATOM      6 C    LIG B 372      11.215   1.323  59.438  1.00  0.00    +0.000 C 
+ATOM      7 S    LIG B 372       8.807  -0.717  59.360  1.00  0.00    +0.000 S 
+ATOM      8 C    LIG B 372      13.476   0.894  58.273  1.00  0.00    +0.000 C 
+ATOM      9 C    LIG B 372      12.371   0.078  57.555  1.00  0.00    +0.000 A 
+ATOM     10 C    LIG B 372       9.116  -0.726  61.956  1.00  0.00    +0.000 C 
+ATOM     11 C    LIG B 372      11.163   0.149  58.430  1.00  0.00    +0.000 A 
+ATOM     12 O    LIG B 372      12.060   0.147  62.841  1.00  0.00    +0.000 OA
+ATOM     13 C    LIG B 372      11.394   0.793  64.800  1.00  0.00    +0.000 C 
+ATOM     14 C    LIG B 372       9.640  -0.170  60.817  1.00  0.00    +0.000 C 
+ATOM     15 C    LIG B 372      10.735   0.747  60.788  1.00  0.00    +0.000 C 
+ATOM     16 C    LIG B 372      10.903   0.577  63.387  1.00  0.00    +0.000 C 
+ATOM     17 C    LIG B 372      12.752   1.703  59.426  1.00  0.00    +0.000 C 
+ATOM     18 C    LIG B 372      11.402   1.182  62.081  1.00  0.00    +0.000 C 
+ATOM     19 C    LIG B 372       9.688  -0.322  63.271  1.00  0.00    +0.000 C 
+ATOM     20 Cl   LIG B 372       8.054  -2.267  56.672  1.00  0.00    +0.000 C 
+ENDROOT
+BRANCH   8  21
+ATOM     21 C    LIG B 372      14.628   0.036  58.955  1.00  0.00    +0.000 C 
+BRANCH  21  22
+ATOM     22 C    LIG B 372      15.796   1.133  58.515  1.00  0.00    +0.000 C 
+ATOM     23 C    LIG B 372      16.557   1.070  57.118  1.00  0.00    +0.000 C 
+ENDBRANCH  21  22
+ENDBRANCH   8  21
+BRANCH   1  24
+ATOM     24 C    LIG B 372      13.279  -0.738  55.263  1.00  0.00    +0.000 C 
+BRANCH  24  25
+ATOM     25 N    LIG B 372      12.850  -0.702  53.842  1.00  0.00    +0.000 N 
+ATOM     26  H   LIG B 372      11.870  -0.421  53.845  1.00  0.00    +0.000 HD
+ATOM     27  H   LIG B 372      13.087  -1.639  53.517  1.00  0.00    +0.000 HD
+BRANCH  25  28
+ATOM     28 C    LIG B 372      13.528   0.158  52.861  1.00  0.00    +0.000 C 
+BRANCH  28  29
+ATOM     29 C    LIG B 372      14.320   1.388  53.413  1.00  0.00    +0.000 C 
+BRANCH  29  30
+ATOM     30 O    LIG B 372      15.721   1.129  53.379  1.00  0.00    +0.000 OA
+ATOM     31  H   LIG B 372      15.947   0.484  54.068  1.00  0.00    +0.000 HD
+ENDBRANCH  29  30
+BRANCH  29  32
+ATOM     32 C    LIG B 372      13.986   2.644  52.556  1.00  0.00    +0.000 C 
+BRANCH  32  33
+ATOM     33 O    LIG B 372      13.087   2.201  51.454  1.00  0.00    +0.000 OA
+ATOM     34  H   LIG B 372      13.604   2.087  50.641  1.00  0.00    +0.000 HD
+ENDBRANCH  32  33
+ENDBRANCH  29  32
+ENDBRANCH  28  29
+ENDBRANCH  25  28
+ENDBRANCH  24  25
+ENDBRANCH   1  24
+TORSDOF 9
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -8.130      1.917      2.409
+REMARK INTER + INTRA:         -12.768
+REMARK INTER:                 -11.685
+REMARK INTRA:                  -1.083
+REMARK UNBOUND:                -0.835
+REMARK  Name = uretilen/gen_s30_18_lig.pdb
+REMARK  13 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_28
+REMARK    2  A    between atoms: C_2  and  Cl_30
+REMARK    3  A    between atoms: C_3  and  C_9
+REMARK    4  A    between atoms: C_5  and  O_7
+REMARK    5  A    between atoms: C_5  and  C_15
+REMARK    6  A    between atoms: C_5  and  C_26
+REMARK    7  A    between atoms: C_8  and  C_11
+REMARK    8  A    between atoms: C_8  and  C_20
+REMARK    9  A    between atoms: O_13  and  C_26
+REMARK   10  A    between atoms: C_15  and  N_29
+REMARK   11  A    between atoms: C_18  and  C_23
+REMARK   12  A    between atoms: C_20  and  C_22
+REMARK   13  A    between atoms: C_28  and  N_29
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1 C    LIG B 372       9.413  -0.492  58.903  1.00  0.00    +0.000 A 
+ATOM      2 C    LIG B 372      10.560  -0.527  61.187  1.00  0.00    +0.000 A 
+ATOM      3 C    LIG B 372      12.591   2.745  58.747  1.00  0.00    +0.000 C 
+ATOM      4 C    LIG B 372       9.452  -0.761  60.398  1.00  0.00    +0.000 A 
+ATOM      5 C    LIG B 372      11.696  -0.069  60.506  1.00  0.00    +0.000 A 
+ATOM      6 C    LIG B 372      12.748   1.168  58.345  1.00  0.00    +0.000 C 
+ATOM      7 S    LIG B 372      13.118   0.146  61.309  1.00  0.00    +0.000 S 
+ATOM      8 C    LIG B 372      11.015   0.180  56.709  1.00  0.00    +0.000 C 
+ATOM      9 C    LIG B 372      10.538  -0.063  58.164  1.00  0.00    +0.000 A 
+ATOM     10 C    LIG B 372      15.540  -0.412  60.501  1.00  0.00    +0.000 C 
+ATOM     11 C    LIG B 372      11.694   0.277  59.046  1.00  0.00    +0.000 A 
+ATOM     12 O    LIG B 372      15.717  -0.789  57.332  1.00  0.00    +0.000 OA
+ATOM     13 C    LIG B 372      17.827  -0.295  57.284  1.00  0.00    +0.000 C 
+ATOM     14 C    LIG B 372      14.355   0.111  60.049  1.00  0.00    +0.000 C 
+ATOM     15 C    LIG B 372      14.123   0.576  58.720  1.00  0.00    +0.000 C 
+ATOM     16 C    LIG B 372      16.572  -0.081  58.099  1.00  0.00    +0.000 C 
+ATOM     17 C    LIG B 372      12.377   0.982  56.816  1.00  0.00    +0.000 C 
+ATOM     18 C    LIG B 372      15.236   0.523  57.687  1.00  0.00    +0.000 C 
+ATOM     19 C    LIG B 372      16.696  -0.464  59.561  1.00  0.00    +0.000 C 
+ATOM     20 Cl   LIG B 372      10.592  -0.561  63.129  1.00  0.00    +0.000 C 
+ENDROOT
+BRANCH   8  21
+ATOM     21 C    LIG B 372      11.310  -1.130  55.857  1.00  0.00    +0.000 C 
+BRANCH  21  22
+ATOM     22 C    LIG B 372      12.689  -0.474  55.202  1.00  0.00    +0.000 C 
+ATOM     23 C    LIG B 372      13.564  -1.222  54.103  1.00  0.00    +0.000 C 
+ENDBRANCH  21  22
+ENDBRANCH   8  21
+BRANCH   1  24
+ATOM     24 C    LIG B 372       8.032  -0.743  58.126  1.00  0.00    +0.000 C 
+BRANCH  24  25
+ATOM     25 N    LIG B 372       7.692  -2.137  57.747  1.00  0.00    +0.000 N 
+ATOM     26  H   LIG B 372       8.576  -2.639  57.671  1.00  0.00    +0.000 HD
+ATOM     27  H   LIG B 372       7.132  -2.006  56.905  1.00  0.00    +0.000 HD
+BRANCH  25  28
+ATOM     28 C    LIG B 372       6.814  -2.965  58.588  1.00  0.00    +0.000 C 
+BRANCH  28  29
+ATOM     29 C    LIG B 372       7.502  -3.937  59.600  1.00  0.00    +0.000 C 
+BRANCH  29  30
+ATOM     30 O    LIG B 372       8.901  -4.016  59.338  1.00  0.00    +0.000 OA
+ATOM     31  H   LIG B 372       9.393  -3.676  60.102  1.00  0.00    +0.000 HD
+ENDBRANCH  29  30
+BRANCH  29  32
+ATOM     32 C    LIG B 372       7.256  -3.431  61.051  1.00  0.00    +0.000 C 
+BRANCH  32  33
+ATOM     33 O    LIG B 372       8.463  -3.781  61.852  1.00  0.00    +0.000 OA
+ATOM     34  H   LIG B 372       8.720  -3.021  62.398  1.00  0.00    +0.000 HD
+ENDBRANCH  32  33
+ENDBRANCH  29  32
+ENDBRANCH  28  29
+ENDBRANCH  25  28
+ENDBRANCH  24  25
+ENDBRANCH   1  24
+TORSDOF 9
+ENDMDL

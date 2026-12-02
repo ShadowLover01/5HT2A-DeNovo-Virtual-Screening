@@ -1,0 +1,4 @@
+DB_NAME=dummy
+DB_USER=dummy
+DB_HOST=localhost
+DB_PORT=5432
